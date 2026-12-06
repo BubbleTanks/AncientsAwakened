@@ -1,0 +1,19 @@
+﻿{
+  "ANCIENTSAWAKENED.mod_title": "Ancients Awakened",
+  "ANCIENTSAWAKENED-METRICS.title": "إعدادات بيانات اللعب",
+  "ANCIENTSAWAKENED-UPLOAD_METRICS.title": "رفع بيانات اللعب؟",
+  "ANCIENTSAWAKENED-UPLOAD_METRICS.hover.desc": "يفعّل رفع بيانات اللعب للمساعدة في تحسين توازن Ancients Awakened.",
+  "ANCIENTSAWAKENED-INFO.title": "إعدادات تعطيل القدماء",
+  "ANCIENTSAWAKENED-INFO.description": "نُقلت إعدادات تعطيل القدماء وتفعيلهم إلى مودنا الآخر، Ancient Configs Plus.\nإذا أردت تعطيل أي من القدماء أو ترجيح ظهورهم، سواء كانوا من اللعبة الأصلية أو من المودات، فألقِ نظرة عليه!",
+  "ANCIENTSAWAKENED-MITHRIX.title": "إعدادات آثار ميثريكس",
+  "ANCIENTSAWAKENED-MULTIPLAYER_FLAWLESS_HAMMER.title": "تفعيل المطرقة المتقنة في اللعب الجماعي",
+  "ANCIENTSAWAKENED-MULTIPLAYER_FLAWLESS_HAMMER.hover.title": "المطرقة المتقنة في اللعب الجماعي",
+  "ANCIENTSAWAKENED-MULTIPLAYER_FLAWLESS_HAMMER.hover.desc": "يفعّل نسخة فريدة من المطرقة المتقنة للعب الجماعي بتكلفة +1، لكنها تمنح دورًا إضافيًا لجميع الحلفاء.\n(عند تعطيل هذا الخيار، تُستخدم نسخة اللعب الفردي في اللعب الجماعي بدلًا من ذلك.)",
+  "ANCIENTSAWAKENED-MULTIPLAYER_MONSOON_CHARM.title": "تفعيل تعويذة الرياح الموسمية في اللعب الجماعي",
+  "ANCIENTSAWAKENED-MULTIPLAYER_MONSOON_CHARM.hover.title": "تعويذة الرياح الموسمية في اللعب الجماعي",
+  "ANCIENTSAWAKENED-MULTIPLAYER_MONSOON_CHARM.hover.desc": "معطّلة افتراضيًا بسبب احتمال التخريب المتعمد.",
+  "ANCIENTSAWAKENED-SEBASTIAN.title": "إعدادات آثار سيباستيان",
+  "ANCIENTSAWAKENED-MULTIPLAYER_OP_SCANNER.title": "تفعيل الماسح الشامل في اللعب الجماعي",
+  "ANCIENTSAWAKENED-MULTIPLAYER_OP_SCANNER.hover.title": "ماسح سيباستيان للآثار الشاملة",
+  "ANCIENTSAWAKENED-MULTIPLAYER_OP_SCANNER.hover.desc": "يجعل ماسح سيباستيان يمنح الآثار لجميع اللاعبين في اللعب الجماعي، سواء كانوا يملكون الأثر أم لا."
+}
