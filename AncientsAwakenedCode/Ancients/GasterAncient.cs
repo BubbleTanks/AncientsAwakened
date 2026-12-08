@@ -21,7 +21,8 @@ public class GasterAncient : AncientsAwakenedAncient
                 // AncientOption<FragmentedMind>(),
                 AncientOption<ThoughtFibers>(),
                 AncientOption<BlackKnife>(),
-                AncientOption<DarkSpark>()
+                AncientOption<DarkSpark>(),
+                AncientOption<DyingFicus>()
             ),
             MakePool(
                 AncientOption<ReclaimedQuiche>(),

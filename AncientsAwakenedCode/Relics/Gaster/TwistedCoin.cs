@@ -15,6 +15,7 @@ public sealed class TwistedCoin : AncientsAwakenedRelic
         RelicRarity.Ancient;
 
     private bool _hasTriggered;
+    private bool _visitedShop;
 
     protected override IEnumerable<DynamicVar> CanonicalVars => [new GoldVar(222)];
     
@@ -26,21 +27,38 @@ public sealed class TwistedCoin : AncientsAwakenedRelic
         {
             AssertMutable();
             _hasTriggered = value;
+            if(value)
+                Status = RelicStatus.Disabled;
+            InvokeDisplayAmountChanged();
+        }
+    }
+    
+    [SavedProperty] 
+    private bool VisitedShop
+    {
+        get => _visitedShop;
+        set
+        {
+            AssertMutable();
+            _visitedShop = value;
+            if(value)
+                Status = RelicStatus.Active;
             InvokeDisplayAmountChanged();
         }
     }
     
     public override async Task AfterRoomEntered(AbstractRoom room)
     {
-        if (HasTriggered || room is not { RoomType: RoomType.Shop })
+        if (HasTriggered || (room is not { RoomType: RoomType.Shop } && !VisitedShop))
             return;
         Flash();
-        if (Status != RelicStatus.Active)
+        if (!VisitedShop)
         {
-            Status = RelicStatus.Active;
+            VisitedShop = true;
             return;
         }
         await PlayerCmd.GainGold(DynamicVars.Gold.BaseValue, Owner);
         HasTriggered = true;
+        VisitedShop = false;
     }
 }
