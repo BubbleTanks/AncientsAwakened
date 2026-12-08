@@ -1,5 +1,6 @@
 ﻿using AncientsAwakened.AncientsAwakenedCode.Extensions;
 using AncientsAwakened.AncientsAwakenedCode.Interops;
+using BaseLib.Abstracts;
 using BaseLib.Extensions;
 using BaseLib.Utils;
 using MegaCrit.Sts2.Core.Entities.Players;
@@ -7,6 +8,7 @@ using MegaCrit.Sts2.Core.Entities.Relics;
 using MegaCrit.Sts2.Core.Extensions;
 using MegaCrit.Sts2.Core.Factories;
 using MegaCrit.Sts2.Core.Models;
+using MegaCrit.Sts2.Core.Models.Acts;
 using MegaCrit.Sts2.Core.Models.Events;
 using MegaCrit.Sts2.Core.Models.RelicPools;
 using MegaCrit.Sts2.Core.Models.Relics;
@@ -88,9 +90,16 @@ public sealed class EulogyZero : AncientsAwakenedRelic
         listVar.Add(ModelDb.Relic<GoldenCompass>());
         listVar.Add(ModelDb.Relic<FurCoat>());
         listVar.Add(ModelDb.Relic<DustyTome>());
-
+        
         listVar.AddRange(ModelDb.Event<Neow>().AllPossibleOptions.Select(relic => relic.Relic)!);
 
+        var testActOne = ModelDb.Act<Overgrowth>().ToMutable();
+        foreach (var ancient in ModelDb.AllAncients)
+        {
+            if(ancient is CustomAncientModel customAncient && customAncient.IsValidForAct(testActOne))
+                listVar.AddRange(ancient.AllPossibleOptions.Select(relic => relic.Relic)!);
+        }
+        
         if (AncientConfigsPlusInterop.EnabledAct1 != null)
         {
             for (var slot = 1; slot <= 3; slot++)

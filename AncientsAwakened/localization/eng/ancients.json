@@ -239,5 +239,11 @@
   "ANCIENTSAWAKENED-GASTER_ANCIENT.epithet": "The Man Who Speaks In Hands",
   "ANCIENTSAWAKENED-GASTER_ANCIENT.talk.firstVisitEver.0-0.ancient": "[i]VERY VERY INTERESTING.[/i]",
 
-  "ANCIENTSAWAKENED-GASTER_ANCIENT.talk.ANY.0-0r.ancient": "[color=#00C000]I'M GREEN.[/color]"
+  "ANCIENTSAWAKENED-GASTER_ANCIENT.talk.ANY.0-0r.ancient": "[color=#00C000]I'M GREEN.[/color]",
+
+  "ANCIENTSAWAKENED-TEASER_ANCIENT.title": "???",
+  "ANCIENTSAWAKENED-TEASER_ANCIENT.epithet": "John Ancient",
+  "ANCIENTSAWAKENED-TEASER_ANCIENT.talk.firstVisitEver.0-0.ancient": "hiiiiiiiiiiiiiiiiiiiii",
+
+  "ANCIENTSAWAKENED-TEASER_ANCIENT.talk.ANY.0-0r.ancient": ":3"
 }
