@@ -17,7 +17,7 @@ public sealed class Vestige() : AncientsAwakenedCard(1,
 {
     public override bool GainsBlock => true;
     public override CardPoolModel VisualCardPool => ModelDb.CardPool<ShadowPool>();
-    protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(3M, ValueProp.Move), new BlockVar(3M, ValueProp.Move)];
+    protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(4M, ValueProp.Move), new BlockVar(4M, ValueProp.Move)];
     public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Sly];
     
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)

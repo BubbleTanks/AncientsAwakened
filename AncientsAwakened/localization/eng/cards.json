@@ -106,10 +106,11 @@
   "ANCIENTSAWAKENED-PULVERIZE.description": "Deal {Damage:diff()} damage.\nGain {StrengthPower:diff()} [gold]Strength[/gold].",
   "ANCIENTSAWAKENED-PULVERIZE.title": "Pulverize",
 
-  "ANCIENTSAWAKENED-VESTIGE.description": "Gain {Block:diff()} [gold]Block[/gold].\nDeal {Damage:diff()} to ALL enemies.",
+  "ANCIENTSAWAKENED-VESTIGE.description": "Gain {Block:diff()} [gold]Block[/gold].\nDeal {Damage:diff()} damage to ALL enemies.",
   "ANCIENTSAWAKENED-VESTIGE.title": "Vestige",
 
-  "ANCIENTSAWAKENED-REVERE.description": "[gold]Forge[/gold] {Forge:diff()}.\nPut a card from your [gold]Hand[/gold] on top of your [gold]Draw Pile[/gold].",
+  "ANCIENTSAWAKENED-REVERE.selectionScreenPrompt": "Choose a card to put on top of your Draw Pile.",
+  "ANCIENTSAWAKENED-REVERE.description": "[gold]Forge[/gold] {Forge:diff()}.\nPut a card from your [gold]Discard Pile[/gold] on top of your [gold]Draw Pile[/gold].",
   "ANCIENTSAWAKENED-REVERE.title": "Revere",
 
   "ANCIENTSAWAKENED-HARVEST.description": "Deal {Damage:diff()} damage.\nNext turn, gain {Energy:energyIcons()}.",

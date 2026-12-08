@@ -13,8 +13,8 @@ namespace AncientsAwakened.AncientsAwakenedCode.Cards.Gaster;
 
 [Pool(typeof(NecrobinderCardPool))]
 public sealed class Harvest() : AncientsAwakenedCard(2,
-    CardType.Skill, CardRarity.Token,
-    TargetType.Self)
+    CardType.Attack, CardRarity.Token,
+    TargetType.AnyEnemy)
 {
     public override CardPoolModel VisualCardPool => ModelDb.CardPool<ShadowPool>();
     protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(16M, ValueProp.Move), new EnergyVar(1)];

@@ -16,7 +16,7 @@ public sealed class Revere() : AncientsAwakenedCard(1,
     TargetType.Self)
 {
     public override CardPoolModel VisualCardPool => ModelDb.CardPool<ShadowPool>();
-    protected override IEnumerable<DynamicVar> CanonicalVars => [new ForgeVar(5)];
+    protected override IEnumerable<DynamicVar> CanonicalVars => [new ForgeVar(7)];
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
