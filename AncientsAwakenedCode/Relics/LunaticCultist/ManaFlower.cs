@@ -1,5 +1,6 @@
 ﻿using AncientsAwakened.AncientsAwakenedCode.Patches;
 using BaseLib.Utils;
+using Godot;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.Entities.Potions;
@@ -26,7 +27,15 @@ public sealed class ManaFlower : AncientsAwakenedRelic
         if (player != Owner)
             return;
         Flash();
-        var potion = PotionFactory.CreateRandomPotions(PotionFactory.GetPotionOptions(Owner).Where(p => p is { CanBeGeneratedInCombat: true, Rarity: PotionRarity.Common }), 1, Owner.RunState.Rng.CombatPotionGeneration).First().ToMutable();
+        var potion = PotionFactory
+            .CreateRandomPotions(
+                PotionFactory.GetPotionOptions(Owner)
+                    .Where(p => p is { CanBeGeneratedInCombat: true, Rarity: PotionRarity.Common }), 1,
+                Owner.RunState.Rng.CombatPotionGeneration).FirstOrDefault();
+        AncientsAwakenedMain.Logger.Info("Potion Name: " + potion?.Title);
+        potion = potion?.ToMutable();
+        if(potion == null)
+            return;
         potion.Owner = Owner;
         ManaFlowerPatch.ManaFlowerPotionField.Set(potion, true);
         if (potion.TargetType == TargetType.AnyEnemy)

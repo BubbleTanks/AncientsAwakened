@@ -1,5 +1,6 @@
 ﻿using AncientsAwakened.AncientsAwakenedCode.Enchantments.Gaster;
 using BaseLib.Audio;
+using BaseLib.Patches.Content;
 using BaseLib.Utils;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Context;
@@ -28,9 +29,12 @@ public sealed class SnowFeather : AncientsAwakenedRelic
     [
         new("Stronger", 2M)
     ];
+
+    [CustomEnum]
+    public static StaticHoverTip SnowFeatherCredit;
     
     protected override IEnumerable<IHoverTip> ExtraHoverTips =>
-        HoverTipFactory.FromEnchantment<Stronger>(2);
+        [..HoverTipFactory.FromEnchantment<Stronger>(2), HoverTipFactory.Static(SnowFeatherCredit)];
     
     [SavedProperty]
     public bool WasDisabled
