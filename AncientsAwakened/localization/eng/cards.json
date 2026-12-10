@@ -51,7 +51,7 @@
   "ANCIENTSAWAKENED-WEIGHED_DOWN.description": "Removed from your [gold]Deck[/gold] upon emptying a [gold]Heavy Crate[/gold].",
   "ANCIENTSAWAKENED-WEIGHED_DOWN.title": "Weighed Down",
 
-  "ANCIENTSAWAKENED-CINDERBORN.description": "Gain {Block:diff()} [gold]Block[/gold].\nLook at the top {Cards:diff()} of your [gold]Draw Pile[/gold]. Choose any number of them to [gold]Exhaust[/gold]",
+  "ANCIENTSAWAKENED-CINDERBORN.description": "Gain {Block:diff()} [gold]Block[/gold].\nLook at the top {Cards:diff()} cards of your [gold]Draw Pile[/gold]. Choose any number of them to [gold]Exhaust[/gold]",
   "ANCIENTSAWAKENED-CINDERBORN.title": "Cinderborn",
 
   "ANCIENTSAWAKENED-SLEIGHT_OF_HAND.description": "Apply {PoisonPower:diff()} [gold]Poison[/gold].\nWhenever you discard another card, add this to your [gold]Hand[/gold].",
@@ -60,7 +60,7 @@
   "ANCIENTSAWAKENED-NEBULA_HAMMER.description": "[gold]Forge[/gold] {Forge:diff()}.\nReturn this card to your [gold]Hand[/gold].",
   "ANCIENTSAWAKENED-NEBULA_HAMMER.title": "Starfaller",
 
-  "ANCIENTSAWAKENED-NECROTIC_BURST.description": "Apply [gold]Doom[/gold] {Doom:diff()}.\n[gold]Transform[/gold] your [gold]Hand[/gold] into [gold]{IfUpgraded:show:Necrotic Burst+|Necrotic Burst}[/gold].",
+  "ANCIENTSAWAKENED-NECROTIC_BURST.description": "Apply [gold]Doom[/gold] {DoomPower:diff()}.\n[gold]Transform[/gold] your [gold]Hand[/gold] into [gold]{IfUpgraded:show:Necrotic Burst+|Necrotic Burst}[/gold].",
   "ANCIENTSAWAKENED-NECROTIC_BURST.title": "Necrotic Burst",
 
   "ANCIENTSAWAKENED-ELECTROLYZE.description": "[gold]Channel[/gold] {Repeat:diff()} [gold]Lightning[/gold].\nGain {FocusPower:diff()} [gold]Focus[/gold] this turn.",

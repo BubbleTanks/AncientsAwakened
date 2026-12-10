@@ -25,12 +25,13 @@ public sealed class Cinderborn() : AncientsAwakenedCard(2,
         PlayerChoiceContext choiceContext,
         CardPlay play)
     {
+        await CreatureCmd.GainBlock(Owner.Creature, DynamicVars.Block, play);
         var pile = PileType.Draw.GetPile(Owner);
         var cardsToScry = pile.Cards.Take(DynamicVars.Cards.IntValue).ToList();
         var cardsToExhaust = (await CardSelectCmd.FromSimpleGrid(choiceContext, cardsToScry, Owner, new CardSelectorPrefs(CardSelectorPrefs.ExhaustSelectionPrompt, 0, cardsToScry.Count))).ToList();
         foreach (var card in cardsToExhaust)
         {
-            await CardCmd.Exhaust(choiceContext, card, false, true);
+            await CardCmd.Exhaust(choiceContext, card);
             CombatManager.Instance.History.CardDiscarded(Owner.Creature.CombatState, card);
             await Hook.AfterCardDiscarded(Owner.Creature.CombatState, choiceContext, card);
         }
