@@ -56,7 +56,6 @@ public sealed class HeavyCrate() : AncientsAwakenedCard(2, CardType.Quest, CardR
             HeavyCrateRewards.Gold, 
             HeavyCrateRewards.Gold, 
             HeavyCrateRewards.Gold, 
-            HeavyCrateRewards.Gold, 
             HeavyCrateRewards.Potion, 
             HeavyCrateRewards.Potion, 
             HeavyCrateRewards.CardReward, 
@@ -67,7 +66,7 @@ public sealed class HeavyCrate() : AncientsAwakenedCard(2, CardType.Quest, CardR
             HeavyCrateRewards.Relic, 
             HeavyCrateRewards.RareCardReward
         ]);
-        Rewards = list.Select(r => (int)r).ToArray();
+        Rewards = [.. list.Select(r => (int)r)];
     }
     
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
@@ -129,6 +128,7 @@ public sealed class HeavyCrate() : AncientsAwakenedCard(2, CardType.Quest, CardR
     
     protected override void AddExtraArgsToDescription(LocString description)
     {
-        description.Add("HasDeckVersion", DeckVersion != null);
+        description.Add("HasDeckVersion", DeckVersion != null || Pile?.Type == PileType.Deck);
+        description.Add("InCombatOrDeck", IsInCombat || Pile?.Type == PileType.Deck);
     }
 }
