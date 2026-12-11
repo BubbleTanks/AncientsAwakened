@@ -20,7 +20,8 @@ public sealed class TheMoon : AncientsAwakenedRelic
         decimal amount,
         ValueProp props,
         Creature? dealer,
-        CardModel? cardSource)
+        CardModel? cardSource,
+        DamagePreviewTiming timing)
     {
         return target != Owner.Creature || !props.IsPoweredAttack() || decimal.Truncate(amount) <= DynamicVars["DamageMaximum"].BaseValue || decimal.Truncate(amount) > DynamicVars["DamageThreshold"].BaseValue ? amount : DynamicVars["DamageMaximum"].BaseValue;
     }

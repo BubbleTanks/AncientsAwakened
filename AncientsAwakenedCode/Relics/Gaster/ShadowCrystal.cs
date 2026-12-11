@@ -128,7 +128,7 @@ public sealed class ShadowCrystal : AncientsAwakenedRelic
         } 
         
         if (cardId == null) 
-            return Owner.RunState.CreateCard<Darken>(owner);
+            return owner.RunState.CreateCard<Darken>(owner);
         
         var cardModel = owner.RunState.CreateCard(ModelDb.GetById<CardModel>(cardId), owner);
         

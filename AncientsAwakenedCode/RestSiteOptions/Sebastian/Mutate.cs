@@ -1,6 +1,7 @@
 ﻿using MegaCrit.Sts2.Core.CardSelection;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
+using MegaCrit.Sts2.Core.Entities.Creatures;
 using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Hooks;
@@ -18,7 +19,7 @@ public sealed class Mutate(Player owner) : AncientsAwakenedRestSiteOption(owner)
 
     public static decimal HpCost(Player player)
     {
-        return Hook.ModifyHpLost(player.RunState, player.Creature.CombatState, player.Creature, HP_LOSS, ValueProp.Unpowered | ValueProp.Unblockable, player.Creature, null,HpLossHookPhase.AfterOsty, out _);
+        return Hook.ModifyHpLost(player.RunState, player.Creature.CombatState, player.Creature, HP_LOSS, ValueProp.Unpowered | ValueProp.Unblockable, player.Creature, null, DamagePreviewTiming.None,HpLossHookPhase.AfterOsty, out _);
     }
 
     public override bool IsEnabled => GetRemovableCardCount(Owner) >= 1 && (Owner.Creature.CurrentHp > HpCost(Owner) || !Hook.ShouldDie(Owner.RunState, Owner.Creature.CombatState, Owner.Creature, out _));
