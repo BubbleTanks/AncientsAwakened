@@ -7,3 +7,4 @@ riderModule.iml
 .idea/
 *.sln.DotSettings.user
 *.uid
+Directory.Build.props
