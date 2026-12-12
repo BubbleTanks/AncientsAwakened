@@ -18,5 +18,5 @@ public class PotionDiscardPatch
         }
     }
     
-    internal interface IDisablePotionDiscard;
+    public interface IDisablePotionDiscard;
 }

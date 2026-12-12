@@ -18,11 +18,6 @@ public sealed class ShippingRequest : AncientsAwakenedRelic
     
     protected override IEnumerable<IHoverTip> ExtraHoverTips => HoverTipFactory.FromCardWithCardHoverTips<WeighedDown>().Concat(HoverTipFactory.FromCardWithCardHoverTips<HeavyCrate>());
     
-    public ShippingRequest()
-    {
-        this.BlacklistFromEulogy();
-    }
-
     public override async Task AfterObtained()
     {
         var list = new List<CardPileAddResult>

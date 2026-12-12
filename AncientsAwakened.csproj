@@ -65,6 +65,7 @@
         <None Condition="Exists('Directory.Build.props')" Include="Directory.Build.props"/>
         <None Include=".gitignore"/>
         <None Include="AncientsAwakened.json"/>
+        <Content Include="Directory.Build.props" />
         <Content Include="Directory.Build.props.txt" />
         <None Include="project.godot"/>
         <None Include="AncientsAwakened/**"/>

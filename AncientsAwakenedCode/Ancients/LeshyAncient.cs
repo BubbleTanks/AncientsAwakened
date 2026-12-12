@@ -24,7 +24,7 @@ public sealed class LeshyAncient : AncientsAwakenedAncient
             ),
             MakePool(
                 AncientOption<FilmRoll>(),
-                AncientOption<TheMoon>(),
+                AncientOption<ParticleScanner>(),
                 AncientOption<Goobert>()
             ));
     

@@ -60,7 +60,7 @@
   "ANCIENTSAWAKENED-NEBULA_HAMMER.description": "[gold]Forge[/gold] {Forge:diff()}.\nReturn this card to your [gold]Hand[/gold].",
   "ANCIENTSAWAKENED-NEBULA_HAMMER.title": "Starfaller",
 
-  "ANCIENTSAWAKENED-NECROTIC_BURST.description": "Apply [gold]Doom[/gold] {DoomPower:diff()}.\n[gold]Transform[/gold] your [gold]Hand[/gold] into [gold]{IfUpgraded:show:Necrotic Burst+|Necrotic Burst}[/gold].",
+  "ANCIENTSAWAKENED-NECROTIC_BURST.description": "Apply {DoomPower:diff()} [gold]Doom[/gold].\n[gold]Transform[/gold] your [gold]Hand[/gold] into [gold]{IfUpgraded:show:Necrotic Burst+|Necrotic Burst}[/gold].",
   "ANCIENTSAWAKENED-NECROTIC_BURST.title": "Necrotic Burst",
 
   "ANCIENTSAWAKENED-ELECTROLYZE.description": "[gold]Channel[/gold] {Repeat:diff()} [gold]Lightning[/gold].\nGain {FocusPower:diff()} [gold]Focus[/gold] this turn.",
@@ -76,6 +76,9 @@
   "ANCIENTSAWAKENED-INSCRYBE.selectionScreenPrompt": "Choose a card to inscrybe.",
   "ANCIENTSAWAKENED-INSCRYBE.description": "Deal {Damage:diff()} damage.\nChoose a card in your [gold]Hand[/gold] to make a copy of.",
   "ANCIENTSAWAKENED-INSCRYBE.title": "Inscrybe",
+
+  "ANCIENTSAWAKENED-P03S_IDEA.description": "Whenever you draw this card, mark a random card in your hand. ",
+  "ANCIENTSAWAKENED-P03S_IDEA.title": "P03's Idea",
 
   
   "ANCIENTSAWAKENED-LUNATIC_RITUAL.description": "Gain {RitualPower:diff()} [gold]Ritual[/gold].\nAt the start of your turn, deal {LunaticRitualPower:diff()} damage to ALL enemies.",

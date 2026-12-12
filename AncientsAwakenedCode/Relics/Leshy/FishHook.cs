@@ -3,6 +3,7 @@ using BaseLib.Utils;
 using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Creatures;
+using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.Entities.Relics;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.HoverTips;
@@ -18,19 +19,15 @@ public sealed class FishHook : AncientsAwakenedRelic
     public override RelicRarity Rarity => RelicRarity.Ancient;
     
     protected override IEnumerable<IHoverTip> ExtraHoverTips => [StunIntent.GetStaticHoverTip()];
-
-    public override async Task BeforeSideTurnStart(
-        PlayerChoiceContext choiceContext,
-        CombatSide side,
-        IReadOnlyList<Creature> participants,
-        ICombatState combatState)
+    
+    public override async Task AfterPlayerTurnStart(PlayerChoiceContext choiceContext, Player player)
     {
-        if (!participants.Contains(Owner.Creature) || Owner.PlayerCombatState?.TurnNumber > 1 || Owner.RunState.CurrentRoom?.RoomType != RoomType.Elite)
+        if (player != Owner || Owner.PlayerCombatState?.TurnNumber > 1 || Owner.RunState.CurrentRoom?.RoomType != RoomType.Elite)
             return;
         Flash();
         var hittableEnemies = Owner.Creature.CombatState.HittableEnemies;
         VfxCmd.PlayOnCreatureCenters(hittableEnemies, "vfx/vfx_starry_impact");
-        foreach (Creature creature in hittableEnemies)
+        foreach (var creature in hittableEnemies)
         {
             if (!creature.IsStunned)
                 await CreatureCmd.Stun(creature);

@@ -140,6 +140,11 @@
   "ANCIENTSAWAKENED-THE_SMOKE.eventDescription": "[gold]Enchant[/gold] a card that [gold]Exhausts[/gold] with [purple]Candlelit[/purple].",
   "ANCIENTSAWAKENED-THE_SMOKE.flavor": "Smoke from an expired candle, preserved in glass. Some of it leaks out, tainting your breath.",
   "ANCIENTSAWAKENED-THE_SMOKE.title": "The Smoke",
+  
+  "ANCIENTSAWAKENED-PARTICLE_SCANNER.description": "Upon pickup, add [blue]1[/blue] [red]P03's Idea[/red] to your [gold]Deck[/gold]. Gain {Energy:energyIcons()} at the start of each turn.",
+  "ANCIENTSAWAKENED-PARTICLE_SCANNER.eventDescription": "Add [blue]1[/blue] [red]P03's Idea[/red] to your [gold]Deck[/gold]. Gain {Energy:energyIcons()} at the start of each turn.",
+  "ANCIENTSAWAKENED-PARTICLE_SCANNER.flavor": "",
+  "ANCIENTSAWAKENED-PARTICLE_SCANNER.title": "Particle Scanner",
 
   
   "ANCIENTSAWAKENED-MYSTERIOUS_TABLET.description": "Add [blue]1[/blue] [gold]Lunatic Ritual[/gold] to your [gold]Deck[/gold].",
