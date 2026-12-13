@@ -141,8 +141,7 @@
   "ANCIENTSAWAKENED-THE_SMOKE.flavor": "Smoke from an expired candle, preserved in glass. Some of it leaks out, tainting your breath.",
   "ANCIENTSAWAKENED-THE_SMOKE.title": "The Smoke",
   
-  "ANCIENTSAWAKENED-PARTICLE_SCANNER.description": "Upon pickup, add [blue]1[/blue] [red]P03's Idea[/red] to your [gold]Deck[/gold]. Gain {Energy:energyIcons()} at the start of each turn.",
-  "ANCIENTSAWAKENED-PARTICLE_SCANNER.eventDescription": "Add [blue]1[/blue] [red]P03's Idea[/red] to your [gold]Deck[/gold]. Gain {Energy:energyIcons()} at the start of each turn.",
+  "ANCIENTSAWAKENED-PARTICLE_SCANNER.description": "At the start of your turn, gain {Energy:energyIcons()} and mark a card in your [gold]Hand[/gold]. If you don't play the marked card first, lose {EnergyLoss:energyIcons()}.",
   "ANCIENTSAWAKENED-PARTICLE_SCANNER.flavor": "",
   "ANCIENTSAWAKENED-PARTICLE_SCANNER.title": "Particle Scanner",
 
@@ -202,6 +201,7 @@
   "ANCIENTSAWAKENED-BROKEN_RAINCATCHER.title": "Broken Raincatcher",
 
   "ANCIENTSAWAKENED-CORE_TABLET.description": "Upon pickup, choose [blue]1[/blue] of [blue]{Cards}[/blue] Powers to add to your [gold]Deck[/gold].",
+  "ANCIENTSAWAKENED-CORE_TABLET.eventDescription": "Choose [blue]1[/blue] of [blue]{Cards}[/blue] Powers to add to your [gold]Deck[/gold].",
   "ANCIENTSAWAKENED-CORE_TABLET.flavor": "",
   "ANCIENTSAWAKENED-CORE_TABLET.title": "Core Tablet",
 
@@ -229,11 +229,13 @@
   "ANCIENTSAWAKENED-SHADOW_CRYSTAL.flavor": "Obtain {AncientCard.StringValue:cond:[gold]{}[/gold]|an [gold]Shadow Card[/gold]}.",
   "ANCIENTSAWAKENED-SHADOW_CRYSTAL.title": "Shadow Crystal",
   
-  "ANCIENTSAWAKENED-RECLAIMED_QUICHE.description": "Upon pickup, procure [blue]{Potions}[/blue] [gold]Bottled Dreams[/gold] and add [blue]1[/blue] [red]Guilty[/red] to your [gold]Deck[/gold].",
+  "ANCIENTSAWAKENED-RECLAIMED_QUICHE.description": "Upon pickup, procure [blue]{Potions}[/blue] [gold]Bottled Dreams[/gold] and add [blue]1[/blue] [red]Injury[/red] to your [gold]Deck[/gold].",
+  "ANCIENTSAWAKENED-RECLAIMED_QUICHE.eventDescription": "Procure [blue]{Potions}[/blue] [gold]Bottled Dreams[/gold] and add [blue]1[/blue] [red]Injury[/red] to your [gold]Deck[/gold].",
   "ANCIENTSAWAKENED-RECLAIMED_QUICHE.flavor": "",
   "ANCIENTSAWAKENED-RECLAIMED_QUICHE.title": "Reclaimed Quiche",
 
-  "ANCIENTSAWAKENED-MELTING_CANDLE.description": "Upon pickup, [gold]Transform[/gold] and [gold]Upgrade[/gold] [blue]{Cards}[/blue] cards and procure [blue]{Potions}[/blue] [gold]Hot Wax[/gold].",
+  "ANCIENTSAWAKENED-MELTING_CANDLE.description": "Upon pickup, [gold]Transform[/gold] and [gold]Upgrade[/gold] [blue]{Cards}[/blue] cards and procure [blue]{Potions}[/blue] [red]Hot Wax[/red].",
+  "ANCIENTSAWAKENED-MELTING_CANDLE.eventDescription": "[gold]Transform[/gold] and [gold]Upgrade[/gold] [blue]{Cards}[/blue] cards and procure [blue]{Potions}[/blue] [red]Hot Wax[/red].",
   "ANCIENTSAWAKENED-MELTING_CANDLE.flavor": "",
   "ANCIENTSAWAKENED-MELTING_CANDLE.title": "Melting Candle",
 
@@ -256,6 +258,7 @@
   "ANCIENTSAWAKENED-DARK_SPARK.title": "Dark Spark",
 
   "ANCIENTSAWAKENED-THOUGHT_FIBERS.description": "Upon pickup, ALL players add a random [gold]Multiplayer Card[/gold] to their [gold]Deck[/gold].",
+  "ANCIENTSAWAKENED-THOUGHT_FIBERS.eventDescription": "ALL players add a random [gold]Multiplayer Card[/gold] to their [gold]Deck[/gold].",
   "ANCIENTSAWAKENED-THOUGHT_FIBERS.flavor": "",
   "ANCIENTSAWAKENED-THOUGHT_FIBERS.title": "Thought Fibers",
 

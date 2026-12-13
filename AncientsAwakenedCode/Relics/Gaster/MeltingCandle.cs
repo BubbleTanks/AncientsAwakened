@@ -18,7 +18,7 @@ public sealed class MeltingCandle : AncientsAwakenedRelic
 
     protected override IEnumerable<DynamicVar> CanonicalVars => [new CardsVar(2), new ("Potions", 2M)];
     
-    protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromPotion<HotWax>()];
+    protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromPotion<HotWax>(), HoverTipFactory.Static(StaticHoverTip.Transform)];
     
     public override async Task AfterObtained()
     {

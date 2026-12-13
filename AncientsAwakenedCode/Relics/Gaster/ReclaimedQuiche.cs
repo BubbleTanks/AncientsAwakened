@@ -17,13 +17,13 @@ public sealed class ReclaimedQuiche : AncientsAwakenedRelic
 
     protected override IEnumerable<DynamicVar> CanonicalVars => [new ("Potions", 2M)];
     
-    protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromPotion<BottledDream>(), HoverTipFactory.FromCard<Guilty>()];
+    protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromPotion<BottledDream>(), HoverTipFactory.FromCard<Injury>()];
     
     public override async Task AfterObtained()
     {
         
         for(var i = 0; i < DynamicVars["Potions"].IntValue; i++)
             await PotionCmd.TryToProcure<BottledDream>(Owner);
-        await CardPileCmd.AddCurseToDeck<Guilty>(Owner);
+        await CardPileCmd.AddCurseToDeck<Injury>(Owner);
     }
 }

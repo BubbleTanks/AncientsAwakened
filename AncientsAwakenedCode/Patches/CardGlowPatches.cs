@@ -1,30 +1,32 @@
-﻿using System.Reflection.Emit;
-using AncientsAwakened.AncientsAwakenedCode.Cards.Leshy;
-using BaseLib.Utils;
+﻿using AncientsAwakened.AncientsAwakenedCode.Relics.Leshy;
 using Godot;
 using HarmonyLib;
-using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Nodes.Cards.Holders;
 
 namespace AncientsAwakened.AncientsAwakenedCode.Patches;
 
 public class CardGlowPatches
 {
+    private static readonly Color MarkedColor = new(0f/255f, 0f/255f, 255/255f, 0.98f);
+    
     // thank you to halfocused for these patches which I shamelessly stole.
-    [HarmonyPatch(typeof(CardModel), "ShouldGlowGold", MethodType.Getter)]
+    [HarmonyPatch(typeof(NHandCardHolder), nameof(NHandCardHolder.UpdateCard))]
     private class CardGlowPatch
     {
         [HarmonyPostfix]
-        private static void MakeGlowGold(CardModel __instance, ref bool __result)
+        private static void MakeGlowColor(NHandCardHolder __instance)
         {
-            if (P03sIdea.P03Field.Get(__instance))
+            
+            if(__instance.CardModel == null)
+                return;
+            if (ParticleScanner.P03Field.Get(__instance.CardModel))
             {
-                __result = true;
+                __instance.CardNode.CardHighlight.Modulate = MarkedColor;
             }
         }
     }
     
-    [HarmonyPatch(typeof(NHandCardHolder), nameof(NHandCardHolder.UpdateCard))]
+    /*[HarmonyPatch(typeof(NHandCardHolder), nameof(NHandCardHolder.UpdateCard))]
     private class CardGlowTweakPatch
     {
         [HarmonyTranspiler]
@@ -58,9 +60,6 @@ public class CardGlowPatches
                 new CodeMatch(OpCodes.Call),
                 new CodeMatch(OpCodes.Callvirt),
                 new CodeMatch(OpCodes.Ldsfld), //
-                /*
-                 * We want to sneak in our method here
-                 */
                 new CodeMatch(OpCodes.Callvirt) //set_Modulate
             ).ThrowIfInvalid("Could not find glow color assignment");
 
@@ -78,10 +77,7 @@ public class CardGlowPatches
 
         private static Color TweakColor(Color oldColor, CardModel cardModel)
         {
-            return MarkedColor;
-            return P03sIdea.P03Field.Get(cardModel) ? MarkedColor : oldColor;
+            return ParticleScanner.P03Field.Get(cardModel) ? MarkedColor : oldColor;
         }
-        
-        private static readonly Color MarkedColor = new(70f/255f, 130f/255f, 180f/255f, 0.98f);
-    }
+    }*/
 }

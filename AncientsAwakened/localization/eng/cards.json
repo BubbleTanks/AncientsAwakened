@@ -77,9 +77,6 @@
   "ANCIENTSAWAKENED-INSCRYBE.description": "Deal {Damage:diff()} damage.\nChoose a card in your [gold]Hand[/gold] to make a copy of.",
   "ANCIENTSAWAKENED-INSCRYBE.title": "Inscrybe",
 
-  "ANCIENTSAWAKENED-P03S_IDEA.description": "Whenever you draw this card, mark a random card in your hand. ",
-  "ANCIENTSAWAKENED-P03S_IDEA.title": "P03's Idea",
-
   
   "ANCIENTSAWAKENED-LUNATIC_RITUAL.description": "Gain {RitualPower:diff()} [gold]Ritual[/gold].\nAt the start of your turn, deal {LunaticRitualPower:diff()} damage to ALL enemies.",
   "ANCIENTSAWAKENED-LUNATIC_RITUAL.title": "Lunatic Ritual",
