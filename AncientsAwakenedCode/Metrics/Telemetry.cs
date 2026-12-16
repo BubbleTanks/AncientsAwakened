@@ -88,7 +88,7 @@ public static class Telemetry
         ulong localPlayerId)
     {
         // Respect the game's own metrics preference.
-        if (!MetricUtilities.ShouldUploadMetrics(true))
+        if (!MetricUtilities.ShouldUploadMetrics())
         {
             Console.WriteLine(
                 "[AncientsAwakened] Metrics skipped: " +
@@ -232,7 +232,7 @@ public static class Telemetry
         {
             Ascension = run.Ascension,
             TotalPlaytime = progress.TotalPlaytime,
-            TotalWinRate = (float)progress.GetTotalNumberOfWins() / progress.GetTotalNumberOfRuns(),
+            TotalWinRate = (float)progress.Wins / progress.NumberOfRuns,
             NumReloads = run.NumReloads,
             BuildId = ReleaseInfoManager.Instance.ReleaseInfo?.Version ?? "NON-RELEASE-VERSION",
             BuildType = PlatformUtil.GetPlatformBranch()
@@ -281,7 +281,6 @@ public static class Telemetry
                     .PotionDiscarded)
                 .Select(p => p.Entry)
                 .ToList(),
-            GameMode = run.GameMode.ToString(),
         };
     }
 

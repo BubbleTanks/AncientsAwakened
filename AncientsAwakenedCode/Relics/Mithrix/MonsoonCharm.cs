@@ -38,9 +38,9 @@ public sealed class MonsoonCharm : AncientsAwakenedRelic
         return Task.CompletedTask;
     }
     
-    protected override bool IsAllowedInternal(IRunState runState)
+    public override bool IsAllowed(IRunState runState)
     {
-        return (runState.Players.Count == 1 || AncientConfigs.MultiplayerMonsoonCharm) && runState.GameMode != GameMode.Blitz;
+        return (runState.Players.Count == 1 || AncientConfigs.MultiplayerMonsoonCharm);
     }
 
     protected override bool RelicAllowedToSpawn(Player owner)
