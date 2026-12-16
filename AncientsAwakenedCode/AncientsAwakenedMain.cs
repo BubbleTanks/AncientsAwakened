@@ -1,4 +1,5 @@
 using System.Reflection;
+using AncientsAwakened.AncientsAwakenedCode.Metrics;
 using AncientsAwakened.AncientsAwakenedCode.UI;
 using BaseLib.Config;
 using Godot;
@@ -23,6 +24,8 @@ public partial class AncientsAwakenedMain : Node
     {
         ScriptManagerBridge.LookupScriptsInAssembly(Assembly.GetExecutingAssembly());
         Harmony harmony = new(ModId);
+        
+        ModManager.OnMetricsUpload += Telemetry.OnMetricsUpload;
         ModConfigRegistry.Register(ModId, new AncientConfigs());
         harmony.PatchAll(Assembly.GetExecutingAssembly());
     }
