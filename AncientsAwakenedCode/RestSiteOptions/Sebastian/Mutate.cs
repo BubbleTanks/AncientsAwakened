@@ -22,7 +22,7 @@ public sealed class Mutate(Player owner) : AncientsAwakenedRestSiteOption(owner)
 
     public static decimal HpCost(Player player)
     {
-        return Hook.ModifyHpLost(player.RunState, player.Creature.CombatState, player.Creature, HP_LOSS, ValueProp.Unpowered | ValueProp.Unblockable, player.Creature, null,HpLossHookPhase.AfterOsty, out _);
+        return Hook.ModifyHpLost(player.RunState, player.Creature.CombatState, player.Creature, HP_LOSS, ValueProp.Unpowered | ValueProp.Unblockable, player.Creature, null, DamagePreviewTiming.None,HpLossHookPhase.AfterOsty, out _);
     }
 
     public override bool IsEnabled => GetRemovableCardCount(Owner) >= 1 && (Owner.Creature.CurrentHp > HpCost(Owner) || !Hook.ShouldDie(Owner.RunState, Owner.Creature.CombatState, Owner.Creature, out _));
