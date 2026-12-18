@@ -1,0 +1,20 @@
+{
+  "ANCIENTSAWAKENED-BREAK_BENEATH_ME_POWER.description": "في نهاية دورك، احصل على دور إضافي.",
+  "ANCIENTSAWAKENED-BREAK_BENEATH_ME_POWER.smartDescription": "في نهاية دورك، احصل على دور إضافي.",
+  "ANCIENTSAWAKENED-BREAK_BENEATH_ME_POWER.title": "تحطّم تحتي",
+  "ANCIENTSAWAKENED-DISADVANTAGED_POWER.description": "المخلوقات في وضع غير مواتٍ تلحق ضرر هجوم أقل بنسبة [blue]15%[/blue] وتتلقى ضررًا أكبر بنسبة [blue]30%[/blue] من الهجمات.",
+  "ANCIENTSAWAKENED-DISADVANTAGED_POWER.smartDescription": "ألحق ضرر هجوم أقل بنسبة [blue]15%[/blue] وتلقَّ ضرر هجوم أكبر بنسبة [blue]30%[/blue] لمدة [blue]{Amount}[/blue] {Amount:plural:دور|أدوار}.",
+  "ANCIENTSAWAKENED-DISADVANTAGED_POWER.title": "وضع غير مواتٍ",
+  "ANCIENTSAWAKENED-STUN_NEXT_TURN_POWER.description": "المخلوقات المذهولة لا تستطيع التصرف.",
+  "ANCIENTSAWAKENED-STUN_NEXT_TURN_POWER.smartDescription": "{Amount:plural:في الدور التالي|خلال الأدوار [blue]{}[/blue] التالية}، يكون هذا المخلوق [gold]مذهولًا[/gold].",
+  "ANCIENTSAWAKENED-STUN_NEXT_TURN_POWER.title": "ذهول الدور التالي",
+  "ANCIENTSAWAKENED-LUNATIC_RITUAL_POWER.description": "في بداية دورك، ألحق ضررًا بجميع الأعداء.",
+  "ANCIENTSAWAKENED-LUNATIC_RITUAL_POWER.smartDescription": "في بداية دورك، ألحق [blue]{Amount}[/blue] ضررًا بجميع الأعداء.",
+  "ANCIENTSAWAKENED-LUNATIC_RITUAL_POWER.title": "طقس الجنون",
+  "ANCIENTSAWAKENED-VORTEX_POWER.description": "تلحق الهجمات ضررًا أكبر بنسبة [blue]10%[/blue].",
+  "ANCIENTSAWAKENED-VORTEX_POWER.smartDescription": "تلحق الهجمات ضررًا أكبر بنسبة [blue]{Amount}%[/blue].",
+  "ANCIENTSAWAKENED-VORTEX_POWER.title": "دوامة",
+  "ANCIENTSAWAKENED-GUIDANCE_POWER.description": "في نهاية المعركة، [gold]طوّر[/gold] بطاقة في [gold]مجموعتك[/gold].",
+  "ANCIENTSAWAKENED-GUIDANCE_POWER.smartDescription": "في نهاية المعركة، [gold]طوّر[/gold] [blue]{Amount}[/blue] {Amount:plural:بطاقة|بطاقات} في [gold]مجموعتك[/gold].",
+  "ANCIENTSAWAKENED-GUIDANCE_POWER.title": "إرشاد"
+}

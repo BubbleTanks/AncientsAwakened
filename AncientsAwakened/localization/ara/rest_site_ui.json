@@ -1,0 +1,10 @@
+﻿{
+  "ANCIENTSAWAKENED-MUTATE.description": "[gold]حوّل[/gold] [blue]1[/blue] بطاقة في [gold]مجموعتك[/gold] واخسر [blue]8[/blue] HP.",
+  "ANCIENTSAWAKENED-MUTATE.descriptionDisabled": "[red]تحتاج إلى بطاقة واحدة قابلة للتحويل على الأقل في مجموعتك.[/red]",
+  "ANCIENTSAWAKENED-MUTATE.descriptionHpDisabled": "[red]ليست لديك HP كافية للتحويل.[/red]",
+  "ANCIENTSAWAKENED-MUTATE.name": "تحوير",
+  "ANCIENTSAWAKENED-PROSPECT.description": "اكسب [blue]250-300[/blue] [gold]ذهبًا[/gold].",
+  "ANCIENTSAWAKENED-PROSPECT.name": "تعدين",
+  "ANCIENTSAWAKENED-COLLECT.description": "أضف [blue]1[/blue] [gold]سطوع النجوم[/gold] إلى [gold]مجموعتك[/gold].",
+  "ANCIENTSAWAKENED-COLLECT.name": "جمع"
+}

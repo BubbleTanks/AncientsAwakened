@@ -1,0 +1,8 @@
+﻿{
+  "ANCIENTSAWAKENED-METRICS_FTUE_PROMPT.header": "هل تساعد في تحسين Ancients Awakened؟",
+  "ANCIENTSAWAKENED-METRICS_FTUE_PROMPT.body": "هل ترغب في مشاركة بيانات اللعب بشكل مجهول للمساعدة في تحسين توازن Ancients Awakened؟\n\nتشمل البيانات المجمّعة نتائج الجولات، والصعود، واختيارات البطاقات، ومجموعتك وآثارك النهائية، والمواجهات، واختيارات الأحداث أو المتجر.\n\nلا تُجمع معلومات حساب Steam ولا اسم الحساب ولا معرّف لاعب دائم.\n\nيمكنك تغيير هذا الإعداد لاحقًا في إعدادات التعديلات.",
+  "ANCIENTSAWAKENED-METRICS_FTUE_ENABLED.header": "بيانات اللعب مفعّلة",
+  "ANCIENTSAWAKENED-METRICS_FTUE_ENABLED.body": "شكرًا لك! ستُشارك بيانات الجولات المجهولة للمساعدة في تحليل التوازن.\n\nيمكنك تعطيل ذلك في أي وقت من إعدادات التعديلات.",
+  "ANCIENTSAWAKENED-METRICS_FTUE_DISABLED.header": "بيانات اللعب معطّلة",
+  "ANCIENTSAWAKENED-METRICS_FTUE_DISABLED.body": "لن تُشارك بيانات اللعب.\n\nيمكنك تفعيل ذلك لاحقًا من إعدادات التعديلات."
+}

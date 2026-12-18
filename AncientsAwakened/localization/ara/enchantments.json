@@ -1,0 +1,13 @@
+﻿{
+  "ANCIENTSAWAKENED-MASS.description": "تنقص تكلفة هذه البطاقة {energyPrefix:energyIcons(1)} مرة واحدة في كل معركة.",
+  "ANCIENTSAWAKENED-MASS.title": "كتلة",
+  "ANCIENTSAWAKENED-DESIGN.description": "تكتسب هذه البطاقة [gold]إعادة اللعب[/gold] [blue]1[/blue].",
+  "ANCIENTSAWAKENED-DESIGN.title": "تصميم",
+  "ANCIENTSAWAKENED-CHARMED.description": "تكتسب هذه البطاقة [gold]إعادة اللعب[/gold] [blue]1[/blue]. تكلف {Energy:energyIcons()} إضافية.",
+  "ANCIENTSAWAKENED-CHARMED.title": "مفتون",
+  "ANCIENTSAWAKENED-SMOKEY.description": "لا [gold]تُستهلك[/gold] هذه البطاقة عند لعبها لأول مرة.",
+  "ANCIENTSAWAKENED-SMOKEY.title": "مضاء بالشموع",
+  "ANCIENTSAWAKENED-CELESTIAL.description": "اسحب [blue]{Cards}[/blue] {Cards:plural:بطاقة|بطاقات}.",
+  "ANCIENTSAWAKENED-CELESTIAL.extraCardText": "اسحب [blue]{Cards}[/blue] {Cards:plural:بطاقة|بطاقات}.",
+  "ANCIENTSAWAKENED-CELESTIAL.title": "سماوي"
+}
