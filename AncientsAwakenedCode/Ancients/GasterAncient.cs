@@ -42,7 +42,7 @@ public class GasterAncient : AncientsAwakenedAncient
                 AncientOption<ReclaimedQuiche>(),
                 AncientOption<StrangeKey>(),
                 AncientOption<MeltingCandle>(),
-                AncientOption<ShadowCrystal>(200, relic =>
+                AncientOption<ShadowCrystal>(1, relic =>
                 {
                     if (Owner != null)
                         relic.SetupForPlayer(Owner);
