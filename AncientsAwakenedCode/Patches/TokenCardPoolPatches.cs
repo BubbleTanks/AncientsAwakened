@@ -4,6 +4,7 @@ using HarmonyLib;
 using MegaCrit.Sts2.Core.Factories;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Nodes.Screens.CardLibrary;
+using MegaCrit.Sts2.Core.Runs;
 
 namespace AncientsAwakened.AncientsAwakenedCode.Patches;
 
@@ -42,6 +43,16 @@ public static class TokenCardPoolPatches
     
     [HarmonyPatch(typeof(CardFactory), "FilterForCombat")]
     public class FilterForCombatPatch
+    {
+        public static IEnumerable<CardModel> Postfix(IEnumerable<CardModel> __result)
+        {
+            var card = __result.Where(c => !SpecialTokenPools.Contains(c.VisualCardPool));
+            return card;
+        }
+    }
+    
+    [HarmonyPatch(typeof(CardCreationOptions), nameof(CardCreationOptions.GetPossibleCards))]
+    public class GetPossibleCardsPatch
     {
         public static IEnumerable<CardModel> Postfix(IEnumerable<CardModel> __result)
         {

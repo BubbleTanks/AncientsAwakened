@@ -42,12 +42,7 @@ public sealed class MonsoonCharm : AncientsAwakenedRelic
     {
         return (runState.Players.Count == 1 || AncientConfigs.MultiplayerMonsoonCharm) && runState.GameMode != GameMode.Blitz;
     }
-
-    protected override bool RelicAllowedToSpawn(Player owner)
-    {
-        return IsAllowed(owner.RunState);
-    }
-
+    
     public override bool TryModifyRewards(Player player, List<Reward> rewards, AbstractRoom? room)
     {
         if (player != Owner || (room != null ? (room.RoomType != RoomType.Elite && room.RoomType != RoomType.Monster ? 1 : 0) : 1) != 0)

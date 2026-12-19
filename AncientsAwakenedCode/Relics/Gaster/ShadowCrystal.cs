@@ -8,7 +8,6 @@ using MegaCrit.Sts2.Core.Entities.Relics;
 using MegaCrit.Sts2.Core.HoverTips;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Models;
-using MegaCrit.Sts2.Core.Models.Cards;
 using MegaCrit.Sts2.Core.Models.Characters;
 using MegaCrit.Sts2.Core.Models.RelicPools;
 using MegaCrit.Sts2.Core.Saves;
@@ -57,11 +56,6 @@ public sealed class ShadowCrystal : AncientsAwakenedRelic
     
     protected override IEnumerable<DynamicVar> CanonicalVars => [new StringVar(AncientCardKey)];
     
-    protected override bool RelicAllowedToSpawn(Player owner)
-    {
-        return SetupForPlayer(owner);
-    }
-
     private static Dictionary<ModelId, ModelId> ShadowCrystalCards
     {
         get
@@ -92,7 +86,7 @@ public sealed class ShadowCrystal : AncientsAwakenedRelic
         {
             AssertMutable();
             _ancientCard = value;
-            if (_ancientCard != null)
+            if (_ancientCard == null)
                 return;
             var card = SaveUtil.CardOrDeprecated(_ancientCard);
             _extraHoverTips = card.HoverTips.Concat([HoverTipFactory.FromCard(card)]);
@@ -100,15 +94,11 @@ public sealed class ShadowCrystal : AncientsAwakenedRelic
         }
     }
 
-    public bool SetupForPlayer(Player player)
+    public void SetupForPlayer(Player player)
     {
-        if (player == null)
-            return false;
-        
-        AssertMutable();
-        
-        AncientCard = GetShadowCrystalCard(player).Id;
-        return true;
+        AncientCard = ShadowCrystalCards.TryGetValue(player.Character.Id, out var card)
+            ? card
+            : ModelDb.Card<Darken>().Id;
     }
 
     public override async Task AfterObtained()
@@ -119,25 +109,9 @@ public sealed class ShadowCrystal : AncientsAwakenedRelic
         CardCmd.PreviewCardPileAdd(await CardPileCmd.Add(card, PileType.Deck), 2f);
     }
     
-    private CardModel GetShadowCrystalCard(Player owner)
-    {
-        ModelId? cardId = null;
-        if (ShadowCrystalCards.TryGetValue(owner.Character.Id, out var shadowCard))
-        {
-            cardId = shadowCard;
-        } 
-        
-        if (cardId == null) 
-            return owner.RunState.CreateCard<Darken>(owner);
-        
-        var cardModel = owner.RunState.CreateCard(ModelDb.GetById<CardModel>(cardId), owner);
-        
-        return cardModel;
-    }
-    
-    protected override void AfterCloned()
+    /*protected override void AfterCloned()
     {
         base.AfterCloned();
         _extraHoverTips = [];
-    }
+    }*/
 }

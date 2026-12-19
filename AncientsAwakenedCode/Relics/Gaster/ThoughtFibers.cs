@@ -17,8 +17,6 @@ public sealed class ThoughtFibers : AncientsAwakenedRelic
 {
     public override RelicRarity Rarity =>
         RelicRarity.Ancient;
-
-    protected override bool RelicAllowedToSpawn(Player owner) => IsAllowed(owner.RunState);
     
     protected override bool IsAllowedInternal(IRunState runState) => runState.Players.Count > 1;
 

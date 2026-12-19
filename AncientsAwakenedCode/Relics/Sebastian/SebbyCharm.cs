@@ -14,24 +14,29 @@ using MegaCrit.Sts2.Core.Models.Cards;
 using MegaCrit.Sts2.Core.Models.RelicPools;
 using MegaCrit.Sts2.Core.Nodes;
 using MegaCrit.Sts2.Core.Nodes.Vfx;
+using MegaCrit.Sts2.Core.Runs;
 
 namespace AncientsAwakened.AncientsAwakenedCode.Relics.Sebastian;
 
 [Pool(typeof(EventRelicPool))]
 public sealed class SebbyCharm : AncientsAwakenedRelic
 {
+    private CardModel? _curseCard;
+    
     public override RelicRarity Rarity => RelicRarity.Ancient;
 
     public override bool HasUponPickupEffect => true;
 
-    protected override IEnumerable<DynamicVar> CanonicalVars => [new CardsVar(1)];
+    protected override IEnumerable<DynamicVar> CanonicalVars => [new CardsVar(1), new StringVar("CurseName", CurseCard.Title)];
     
-    protected override IEnumerable<IHoverTip> ExtraHoverTips => HoverTipFactory.FromEnchantment<Charmed>();
+    protected override IEnumerable<IHoverTip> ExtraHoverTips => [..HoverTipFactory.FromEnchantment<Charmed>(), ..HoverTipFactory.FromCardWithCardHoverTips(CurseCard)];
 
     protected override bool RelicAllowedToSpawn(Player owner)
     {
         return owner.Deck.Cards.Any(ModelDb.Enchantment<Charmed>().CanEnchant);
     }
+    
+    private CardModel CurseCard => _curseCard ??= IsCanonical || Owner?.RunState.GameMode != GameMode.Blitz ? ModelDb.Card<Debt>() : ModelDb.Card<Injury>();
 
     public override async Task AfterObtained()
     {

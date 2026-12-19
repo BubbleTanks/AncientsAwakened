@@ -80,14 +80,11 @@ public sealed class ExperimentalSerum : AncientsAwakenedRelic
         {
             AssertMutable();
             _ancientCard = value;
-            if (_ancientCard != null)
-            {
-                var savecard = SaveUtil.CardOrDeprecated(_ancientCard);
-                
-                _extraHoverTips = savecard.HoverTips.Concat([HoverTipFactory.FromCard(savecard, true)]);
-
-                ((StringVar)DynamicVars["card"]).StringValue = savecard.Title;
-            }
+            if (_ancientCard == null) 
+                return;
+            var card = SaveUtil.CardOrDeprecated(_ancientCard);
+            _extraHoverTips = card.HoverTips.Concat([HoverTipFactory.FromCard(card, true)]);
+            ((StringVar)DynamicVars["card"]).StringValue = card.Title;
         }
     }
     

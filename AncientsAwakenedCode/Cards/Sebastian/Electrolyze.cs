@@ -19,7 +19,7 @@ public sealed class Electrolyze() : AncientsAwakenedCard(3,
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => [new RepeatVar(4), new PowerVar<FocusPower>(2)];
 
-    protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromPower<FocusPower>()];
+    protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.Static(StaticHoverTip.Channeling), HoverTipFactory.FromOrb<LightningOrb>(), HoverTipFactory.FromPower<FocusPower>()];
     
     protected override async Task OnPlay(
         PlayerChoiceContext choiceContext,

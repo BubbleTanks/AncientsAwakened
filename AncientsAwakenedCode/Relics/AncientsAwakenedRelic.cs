@@ -42,6 +42,6 @@ public abstract class AncientsAwakenedRelic : CustomRelicModel
 
     protected AncientsAwakenedRelic()
     {
-        this.AddCustomAncientSpawnCondition(model => ((AncientsAwakenedRelic)ToMutable()).RelicAllowedToSpawn(model.Owner));
+        this.AddCustomAncientSpawnCondition(model => ((AncientsAwakenedRelic)ToMutable()).RelicAllowedToSpawn(model.Owner) && IsAllowed(model.Owner.RunState));
     }
 }

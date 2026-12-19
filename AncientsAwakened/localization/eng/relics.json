@@ -60,7 +60,7 @@
   "ANCIENTSAWAKENED-SEBASTIANS_SCANNER.flavor": "\"You want the scanner? What, am I not good enough at finding things for you?~ Fine, fine, but if you break it, I'll rip off your head, got it?\"",
   "ANCIENTSAWAKENED-SEBASTIANS_SCANNER.title": "Sebastian's Scanner",
 
-  "ANCIENTSAWAKENED-MEDICAL_KIT.description": "Whenever you enter a [gold]Rest Site[/gold], gain [blue]{PotionSlots}[/blue] potion slot with a [gold]Neloprephine Shot[/gold].",
+  "ANCIENTSAWAKENED-MEDICAL_KIT.description": "Every {Combats:plural:normal combat|[blue]{}[/blue] normal combats}, gain [blue]{PotionSlots}[/blue] potion slot with a [gold]Neloprephine Shot[/gold].",
   "ANCIENTSAWAKENED-MEDICAL_KIT.flavor": "\"This one's not anything special. Just contains a collection of bandages, gauze, some tools and implements, and a good amount of this miracle serum I found.\"",
   "ANCIENTSAWAKENED-MEDICAL_KIT.title": "Medical Kit",
 
@@ -68,8 +68,8 @@
   "ANCIENTSAWAKENED-WILDLIFE_DOCUMENTS.flavor": "\"This should contain everything you need to know about all the monsters and freaks you may encounter in the Spire. Written by yours truly, of course~\"",
   "ANCIENTSAWAKENED-WILDLIFE_DOCUMENTS.title": "Wildlife Documents",
 
-  "ANCIENTSAWAKENED-SEBBY_CHARM.description": "Upon pickup, [gold]Enchant[/gold] a Power with [purple]Charmed[/purple], and add [blue]1[/blue] [red]Debt[/red] to your [gold]Deck[/gold].",
-  "ANCIENTSAWAKENED-SEBBY_CHARM.eventDescription": "[gold]Enchant[/gold] a Power with [purple]Charmed[/purple], and add [blue]1[/blue] [red]Debt[/red] to your [gold]Deck[/gold].",
+  "ANCIENTSAWAKENED-SEBBY_CHARM.description": "Upon pickup, [gold]Enchant[/gold] a Power with [purple]Charmed[/purple], and add [blue]1[/blue] [red]{CurseName}[/red] to your [gold]Deck[/gold].",
+  "ANCIENTSAWAKENED-SEBBY_CHARM.eventDescription": "[gold]Enchant[/gold] a Power with [purple]Charmed[/purple], and add [blue]1[/blue] [red]{CurseName}[/red] to your [gold]Deck[/gold].",
   "ANCIENTSAWAKENED-SEBBY_CHARM.flavor": "\"Fine, fine. Since you're just so fond of me for some reason, how about a little charm? Best I can do, terribly sorry~\"",
   "ANCIENTSAWAKENED-SEBBY_CHARM.title": "Sebby Charm",
 
@@ -225,8 +225,9 @@
   "ANCIENTSAWAKENED-TWISTED_COIN.flavor": "",
   "ANCIENTSAWAKENED-TWISTED_COIN.title": "Twisted Coin",
 
-  "ANCIENTSAWAKENED-SHADOW_CRYSTAL.description": "Upon pickup, obtain {AncientCard.StringValue:cond:[gold]{}[/gold]|an [gold]Shadow Card[/gold]}.",
-  "ANCIENTSAWAKENED-SHADOW_CRYSTAL.flavor": "Obtain {AncientCard.StringValue:cond:[gold]{}[/gold]|an [gold]Shadow Card[/gold]}.",
+  "ANCIENTSAWAKENED-SHADOW_CRYSTAL.description": "Upon pickup, obtain {AncientCard.StringValue:cond:[gold]{}[/gold]|a [gold]Shadow Card[/gold]}.",
+  "ANCIENTSAWAKENED-SHADOW_CRYSTAL.eventDescription": "Obtain {AncientCard.StringValue:cond:[gold]{}[/gold]|a [gold]Shadow Card[/gold]}.",
+  "ANCIENTSAWAKENED-SHADOW_CRYSTAL.flavor": "",
   "ANCIENTSAWAKENED-SHADOW_CRYSTAL.title": "Shadow Crystal",
   
   "ANCIENTSAWAKENED-RECLAIMED_QUICHE.description": "Upon pickup, procure [blue]{Potions}[/blue] [gold]Bottled Dreams[/gold] and add [blue]1[/blue] [red]Injury[/red] to your [gold]Deck[/gold].",
