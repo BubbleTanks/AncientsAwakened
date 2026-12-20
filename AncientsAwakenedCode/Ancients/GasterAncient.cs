@@ -83,12 +83,12 @@ public class GasterAncient : AncientsAwakenedAncient
     {
         var cardPool = GetCardPool(player.Character);
         
-        var options = CardCreationOptions.ForNonCombatWithDefaultOdds([cardPool], _ => true).WithFlags(CardCreationFlags.NoRarityModification);
-        options = Hook.ModifyCardRewardCreationOptions(player.RunState, player, options);
+        var options = Hook.ModifyCardRewardCreationOptions(player.RunState, player, CardCreationOptions.ForNonCombatWithDefaultOdds([cardPool], _ => true));
+        var uncommonOptions = Hook.ModifyCardRewardCreationOptions(player.RunState, player, CardCreationOptions.ForNonCombatWithDefaultOdds([cardPool], c => c.Rarity is CardRarity.Uncommon or CardRarity.Rare).WithFlags(CardCreationFlags.NoRarityModification));
         
         var bundles = new List<IReadOnlyList<CardModel>>();
         var usedCardIds = new HashSet<CardModel>();
-        for (var num = 0; num < 4; num++)
+        for (var num = 0; num < 5; num++)
         {
             if (rng.NextInt(100) < 1)
             {
@@ -111,14 +111,19 @@ public class GasterAncient : AncientsAwakenedAncient
             }
             
             var bundle = new List<CardModel>();
-            for (var num2 = 0; num2 < 3; num2++)
+            
+            var cardModel2 = CardFactory.CreateForReward(player, usedCardIds, uncommonOptions).CanonicalInstance;
+            bundle.Add(cardModel2);
+            usedCardIds.Add(cardModel2);
+            
+            for (var num2 = 0; num2 < 2; num2++)
             {
-                var cardModel2 = CardFactory.CreateForReward(player, usedCardIds, options).CanonicalInstance;
-                bundle.Add(cardModel2);
-                usedCardIds.Add(cardModel2);
+                var cardModel = CardFactory.CreateForReward(player, usedCardIds, options).CanonicalInstance;
+                bundle.Add(cardModel);
+                usedCardIds.Add(cardModel);
             }
-                
-            bundles.Add(bundle);
+            
+            bundles.Add(bundle.OrderByDescending(c => c.Rarity).ToList());
         }
         return bundles;
     }
